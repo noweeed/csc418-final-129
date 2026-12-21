@@ -8,6 +8,21 @@ import org.junit.jupiter.api.Test;
 class CalculatorTest {
 
     private final Calculator calc = new Calculator();
+    
+    @Test
+    void checkScore0() {
+        assertEquals(12, calc.score(0));
+    }
+    
+    @Test
+    void checkScore2() {
+        assertEquals(22, calc.score(2));
+    }
+
+    @Test
+    void checkScoreMinus2() {
+        assertEquals(2, calc.score(-2));
+    }
 
     @Test
     void addsTwoNumbers() {
