@@ -3,7 +3,7 @@ package pk.edu.comsats.csc418;
 public class Calculator {
 
     public int score(int x) {
-        return x * 5 + 12;
+        return x * 5 + 13;
     }
 
     public int add(int a, int b) {
